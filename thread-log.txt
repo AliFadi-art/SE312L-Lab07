@@ -1,0 +1,166 @@
+Dec 22, 2026 7:39:10 PM lab7.LoggingDemo lambda$0
+INFO: Producer started
+Dec 22, 2026 7:39:10 PM lab7.LoggingDemo lambda$1
+INFO: Consumer started
+Dec 22, 2026 7:39:10 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 1
+Dec 22, 2026 7:39:10 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 1
+Dec 22, 2026 7:39:10 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 2
+Dec 22, 2026 7:39:10 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 2
+Dec 22, 2026 7:39:10 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 3
+Dec 22, 2026 7:39:10 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 3
+Dec 22, 2026 7:39:10 PM lab7.LoggingDemo lambda$1
+INFO: Consumer stopped
+Dec 22, 2026 7:39:10 PM lab7.LoggingDemo lambda$0
+INFO: Producer stopped
+Dec 22, 2026 7:39:10 PM lab7.LoggingDemo main
+INFO: All threads completed
+Dec 22, 2026 7:40:28 PM lab7.LoggingDemo lambda$1
+INFO: Consumer started
+Dec 22, 2026 7:40:28 PM lab7.LoggingDemo lambda$0
+INFO: Producer started
+Dec 22, 2026 7:40:28 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 1
+Dec 22, 2026 7:40:28 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 1
+Dec 22, 2026 7:40:28 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 2
+Dec 22, 2026 7:40:28 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 2
+Dec 22, 2026 7:40:28 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 3
+Dec 22, 2026 7:40:28 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 3
+Dec 22, 2026 7:40:28 PM lab7.LoggingDemo lambda$1
+INFO: Consumer stopped
+Dec 22, 2026 7:40:28 PM lab7.LoggingDemo lambda$0
+INFO: Producer stopped
+Dec 22, 2026 7:40:28 PM lab7.LoggingDemo main
+INFO: All threads completed
+Dec 22, 2026 7:42:17 PM lab7.LoggingDemo lambda$0
+INFO: Producer started
+Dec 22, 2026 7:42:17 PM lab7.LoggingDemo lambda$1
+INFO: Consumer started
+Dec 22, 2026 7:42:17 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 1
+Dec 22, 2026 7:42:17 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 1
+Dec 22, 2026 7:42:17 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 2
+Dec 22, 2026 7:42:17 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 2
+Dec 22, 2026 7:42:17 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 3
+Dec 22, 2026 7:42:17 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 3
+Dec 22, 2026 7:42:17 PM lab7.LoggingDemo lambda$0
+INFO: Producer stopped
+Dec 22, 2026 7:42:17 PM lab7.LoggingDemo lambda$1
+INFO: Consumer stopped
+Dec 22, 2026 7:42:17 PM lab7.LoggingDemo main
+INFO: All threads completed
+Dec 22, 2026 7:42:34 PM lab7.LoggingDemo lambda$0
+INFO: Producer started
+Dec 22, 2026 7:42:34 PM lab7.LoggingDemo lambda$1
+INFO: Consumer started
+Dec 22, 2026 7:42:34 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 1
+Dec 22, 2026 7:42:34 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 1
+Dec 22, 2026 7:42:34 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 2
+Dec 22, 2026 7:42:34 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 2
+Dec 22, 2026 7:42:34 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 3
+Dec 22, 2026 7:42:34 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 3
+Dec 22, 2026 7:42:34 PM lab7.LoggingDemo lambda$0
+INFO: Producer stopped
+Dec 22, 2026 7:42:34 PM lab7.LoggingDemo lambda$1
+INFO: Consumer stopped
+Dec 22, 2026 7:42:34 PM lab7.LoggingDemo main
+INFO: All threads completed
+Dec 22, 2026 7:44:42 PM lab7.LoggingDemo lambda$1
+INFO: Consumer started
+Dec 22, 2026 7:44:42 PM lab7.LoggingDemo lambda$0
+INFO: Producer started
+Dec 22, 2026 7:44:42 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 1
+Dec 22, 2026 7:44:42 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 1
+Dec 22, 2026 7:44:42 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 2
+Dec 22, 2026 7:44:42 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 2
+Dec 22, 2026 7:44:42 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 3
+Dec 22, 2026 7:44:42 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 3
+Dec 22, 2026 7:44:42 PM lab7.LoggingDemo lambda$1
+INFO: Consumer stopped
+Dec 22, 2026 7:44:42 PM lab7.LoggingDemo lambda$0
+INFO: Producer stopped
+Dec 22, 2026 7:44:42 PM lab7.LoggingDemo main
+INFO: All threads completed
+Dec 22, 2026 7:46:49 PM lab7.LoggingDemo lambda$0
+INFO: Producer started
+Dec 22, 2026 7:46:49 PM lab7.LoggingDemo lambda$1
+INFO: Consumer started
+Dec 22, 2026 7:46:49 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 1
+Dec 22, 2026 7:46:49 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 1
+Dec 22, 2026 7:46:49 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 2
+Dec 22, 2026 7:46:49 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 2
+Dec 22, 2026 7:46:49 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 3
+Dec 22, 2026 7:46:49 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 3
+Dec 22, 2026 7:46:49 PM lab7.LoggingDemo lambda$0
+INFO: Producer stopped
+Dec 22, 2026 7:46:49 PM lab7.LoggingDemo lambda$1
+INFO: Consumer stopped
+Dec 22, 2026 7:46:49 PM lab7.LoggingDemo main
+INFO: All threads completed
+Dec 22, 2026 7:55:30 PM lab7.LoggingDemo lambda$1
+INFO: Consumer started
+Dec 22, 2026 7:55:30 PM lab7.LoggingDemo lambda$0
+INFO: Producer started
+Dec 22, 2026 7:55:30 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 1
+Dec 22, 2026 7:55:30 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 1
+Dec 22, 2026 7:55:30 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 2
+Dec 22, 2026 7:55:30 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 2
+Dec 22, 2026 7:55:30 PM lab7.LoggingDemo lambda$1
+INFO: Consumed item: 3
+Dec 22, 2026 7:55:30 PM lab7.LoggingDemo lambda$0
+INFO: Produced item: 3
+Dec 22, 2026 7:55:30 PM lab7.LoggingDemo lambda$1
+INFO: Consumer stopped
+Dec 22, 2026 7:55:30 PM lab7.LoggingDemo lambda$0
+INFO: Producer stopped
+Dec 22, 2026 7:55:30 PM lab7.LoggingDemo main
+INFO: All threads completed
+Dec 22, 2026 7:57:00 PM lab7.LoggingDemo main
+INFO: Producer started
+Dec 22, 2026 7:57:00 PM lab7.LoggingDemo main
+INFO: Producer created item: 1
+Dec 22, 2026 7:57:00 PM lab7.LoggingDemo main
+INFO: Producer created item: 2
+Dec 22, 2026 7:57:00 PM lab7.LoggingDemo main
+INFO: Consumer started
+Dec 22, 2026 7:57:00 PM lab7.LoggingDemo main
+INFO: Consumer processed item: 1
+Dec 22, 2026 7:57:00 PM lab7.LoggingDemo main
+INFO: All threads completed
